@@ -3,7 +3,7 @@
 西南交通大学 2024 级本科生（成都） · 聚焦 **具身智能（Embodied AI）** 方向的物理仿真、强化学习、Sim2Real 与 VLA（视觉-语言-动作）研究。
 
 - **技术主线**：MuJoCo / MuJoCo Warp GPU 并行仿真 · 强化学习（PPO / Sim2Real）· VLA 模型微调与三维空间智能 · 机械臂系统实践
-- **社区参与**：xbotics 社区成员 · ATEC 线上赛参赛队员
+- **社区参与**：xbotics 社区成员 
 
 ---
 
